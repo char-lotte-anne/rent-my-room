@@ -21,7 +21,7 @@ function updateProgress() {
     progressFill.style.width = progress + '%';
     progressText.textContent = `Question ${currentQuestion + 1} of ${totalQuestions}`;
     prevBtn.style.display = currentQuestion > 0 ? 'block' : 'none';
-    nextBtn.textContent = currentQuestion === totalQuestions - 1 ? 'See My Results! →' : 'Next →';
+    nextBtn.textContent = currentQuestion === totalQuestions - 1 ? 'See my results' : 'Next';
 }
 
 function showQuestion(index) {
@@ -35,7 +35,7 @@ function nextQuestion(e) {
     e.preventDefault();
     const qNum = currentQuestion + 1;
     const selected = document.querySelector(`input[name="q${qNum}"]:checked`);
-    if (!selected) { alert('Please select an answer before continuing!'); return; }
+    if (!selected) { alert('Please pick an answer first.'); return; }
     
     answers[`q${qNum}`] = selected.value;
     if (currentQuestion === totalQuestions - 1) { showResults(); return; }
@@ -68,30 +68,30 @@ function getResultType() {
 function getAnalysis() {
     const concerns = [], strengths = [];
     
-    if (answers.q1 === 'bad') concerns.push('Late sleep schedule might not mesh with the household (10pm-1am, 9-11am wake is the vibe)');
-    else if (answers.q1 === 'okay') concerns.push('Night owl schedule could be a slight mismatch');
-    else strengths.push('Your sleep schedule aligns perfectly with us');
+    if (answers.q1 === 'bad') concerns.push('We usually sleep from around 10pm-1am to 9-11am, so an unpredictable schedule might be hard');
+    else if (answers.q1 === 'okay') concerns.push('You stay up later than we do');
+    else strengths.push('Your sleep schedule works with ours');
 
-    if (answers.q2 !== 'great') concerns.push('Partners/guests over frequently could affect shared living');
-    else strengths.push('You prioritize personal space—we love that');
+    if (answers.q2 !== 'great') concerns.push('We should talk about how often your partner would be over');
+    else strengths.push('You wouldn\'t have a partner staying over');
 
-    if (answers.q3 === 'bad' || answers.q3 === 'okay') concerns.push('You might have more guests over than we typically do');
-    else strengths.push('Your social style matches our low-key vibe');
+    if (answers.q3 === 'bad' || answers.q3 === 'okay') concerns.push('You have people over more than we do');
+    else strengths.push('You have people over about as much as we do');
 
-    if (answers.q4 === 'okay' || answers.q4 === 'bad') concerns.push('Dishes are important—we do them daily in the dishwasher');
-    else strengths.push('You\'re committed to keeping the kitchen fresh');
+    if (answers.q4 === 'okay' || answers.q4 === 'bad') concerns.push('We do dishes every day');
+    else strengths.push('You keep up with your dishes');
 
-    if (answers.q5 === 'okay' || answers.q5 === 'bad') concerns.push('We use a chore rotation—consistency matters');
-    else strengths.push('You\'re reliable with household responsibilities');
+    if (answers.q5 === 'okay' || answers.q5 === 'bad') concerns.push('We rotate chores every week and need everyone to do theirs');
+    else strengths.push('You do your chores');
 
-    if (answers.q6 !== 'great' && answers.q6 !== 'good') concerns.push('We value direct, honest communication with conflicts');
-    else strengths.push('You communicate directly—exactly what we need');
+    if (answers.q6 !== 'great' && answers.q6 !== 'good') concerns.push('We like to talk about problems directly');
+    else strengths.push('You talk about problems when they come up');
 
-    if (answers.q7 !== 'great') concerns.push('Rent reliability is non-negotiable');
-    else strengths.push('You\'re financially reliable—huge plus');
+    if (answers.q7 !== 'great') concerns.push('Rent has to be paid on time');
+    else strengths.push('You pay rent on time');
 
-    if (answers.q8 === 'bad') concerns.push('Smoking is a dealbreaker—we need smoke-free');
-    else strengths.push('You respect our no-smoking policy');
+    if (answers.q8 === 'bad') concerns.push('You can\'t smoke in the apartment');
+    else strengths.push('You\'re fine with no smoking in the apartment');
 
     return { strengths, concerns };
 }
@@ -129,17 +129,17 @@ function showResults() {
     // Create title and description
     let titleText = '', descText = '';
     if (resultType === 'perfect') {
-        titleText = '🎉 OMG YES! This Is It!';
-        descText = 'Your answers are basically Charlotte\'s. You get this vibe. This is exactly what we\'re looking for. Let\'s make this happen. 💕';
+        titleText = 'We\'d Be Great Roommates';
+        descText = 'Your answers are almost the same as mine. Please DM me.';
     } else if (resultType === 'great') {
-        titleText = '✨ We Think You\'re a Great Fit!';
-        descText = 'You\'re really aligned with how we live. Small differences, but core values match. We have a good feeling about you—let\'s talk!';
+        titleText = 'We\'d Probably Get Along';
+        descText = 'You live a lot like we do, with a few small differences. DM me and we can talk.';
     } else if (resultType === 'okay') {
-        titleText = '🤔 We Could Make This Work';
-        descText = 'Not a perfect match, but not far off. There are differences, but we\'re open to a conversation. Let\'s see if we can find common ground.';
+        titleText = 'It Could Work';
+        descText = 'We do some things differently, but I\'m open to talking about it.';
     } else {
-        titleText = '💭 Probably Not the Best Fit';
-        descText = 'We appreciate you taking the quiz! But our living styles are different. We are intentional about finding someone similar. We want everyone happy. Good luck! 💕';
+        titleText = 'Probably Not a Good Fit';
+        descText = 'Thanks for taking the quiz. We live pretty differently and I want everyone to be happy here. Good luck with your search.';
     }
 
     const title = document.createElement('h2');
@@ -155,7 +155,7 @@ function showResults() {
     // Score
     const scoreLabel = document.createElement('div');
     scoreLabel.className = 'result-score-label';
-    scoreLabel.textContent = 'Compatibility Score';
+    scoreLabel.textContent = 'Your score';
     resultCard.appendChild(scoreLabel);
 
     const scoreValue = document.createElement('div');
@@ -170,7 +170,7 @@ function showResults() {
 
         if (strengths.length > 0) {
             const strengthsHeader = document.createElement('h3');
-            strengthsHeader.textContent = '✓ What We Love:';
+            strengthsHeader.textContent = 'What matches:';
             details.appendChild(strengthsHeader);
 
             const strengthsList = document.createElement('ul');
@@ -184,7 +184,7 @@ function showResults() {
 
         if (concerns.length > 0) {
             const concernsHeader = document.createElement('h3');
-            concernsHeader.textContent = '⚠ Things to Discuss:';
+            concernsHeader.textContent = 'What we should talk about:';
             details.appendChild(concernsHeader);
 
             const concernsList = document.createElement('ul');
@@ -211,7 +211,7 @@ function showResults() {
     shareTitle.style.fontSize = '1.1rem';
     shareTitle.style.marginBottom = '20px';
     shareTitle.style.color = 'var(--text-dark)';
-    shareTitle.textContent = 'Share Your Results:';
+    shareTitle.textContent = 'Send me your results';
     shareDiv.appendChild(shareTitle);
 
     const buttonContainer = document.createElement('div');
@@ -220,16 +220,6 @@ function showResults() {
     buttonContainer.style.justifyContent = 'center';
     buttonContainer.style.flexWrap = 'wrap';
 
-    const textBtn = document.createElement('button');
-    textBtn.id = 'shareTextBtn';
-    textBtn.className = 'cta-button cta-secondary';
-    textBtn.style.background = '#4CAF50';
-    textBtn.style.borderColor = '#4CAF50';
-    textBtn.style.color = 'white';
-    textBtn.style.border = 'none';
-    textBtn.style.cursor = 'pointer';
-    textBtn.textContent = '💬 Text Results';
-
     const dmLink = document.createElement('a');
     dmLink.href = 'https://instagram.com/char.lotte.anne';
     dmLink.target = '_blank';
@@ -237,9 +227,8 @@ function showResults() {
     dmLink.style.background = '#E1306C';
     dmLink.style.borderColor = '#E1306C';
     dmLink.style.color = 'white';
-    dmLink.textContent = '📸 DM Results';
+    dmLink.textContent = 'DM me on Instagram';
 
-    buttonContainer.appendChild(textBtn);
     buttonContainer.appendChild(dmLink);
     shareDiv.appendChild(buttonContainer);
 
@@ -248,7 +237,7 @@ function showResults() {
     shareNote.style.color = 'var(--text-light)';
     shareNote.style.marginTop = '12px';
     shareNote.style.textAlign = 'center';
-    shareNote.textContent = 'Share your score and tell Charlotte about your results! 🎯';
+    shareNote.textContent = 'Tell me your score when you reach out.';
     shareDiv.appendChild(shareNote);
 
     resultCard.appendChild(shareDiv);
@@ -264,21 +253,10 @@ function showResults() {
     backLink.style.color = 'var(--primary)';
     backLink.style.border = '2px solid var(--primary)';
     backLink.style.display = 'inline-block';
-    backLink.textContent = '← Back to Happy Valley';
+    backLink.textContent = 'Back to the main page';
 
     backDiv.appendChild(backLink);
     resultCard.appendChild(backDiv);
-
-    // Text share button event
-    textBtn.addEventListener('click', () => {
-        let msg = '';
-        if (resultType === 'perfect') msg = `Hey! I got a ${score}% compatibility score on your roommate quiz! 🎉 We're basically the same person!`;
-        else if (resultType === 'great') msg = `Hey! I got a ${score}% compatibility score! ✨ I think we'd be a great fit!`;
-        else if (resultType === 'okay') msg = `Hey! I got a ${score}% compatibility score! 🤔 Let's talk!`;
-        else msg = `Hey! I got a ${score}% compatibility score! 💭 Check out my results!`;
-        
-        window.location.href = `sms:206-981-8327?body=${encodeURIComponent(msg)}`;
-    });
 
     quizSection.style.display = 'none';
     resultsSection.style.display = 'block';

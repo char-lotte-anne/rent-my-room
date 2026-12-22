@@ -190,24 +190,3 @@ document.addEventListener('keydown', (e) => {
     if (e.key === '+' || e.key === '=') zoomIn();
     if (e.key === '-') zoomOut();
 });
-
-/* ===== PHONE CONTACT MENU ===== */
-const phoneContactBtn = document.getElementById('phone-contact-btn');
-const phoneMenu = document.getElementById('phone-menu');
-
-if (phoneContactBtn && phoneMenu) {
-    phoneContactBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        phoneMenu.style.display = phoneMenu.style.display === 'none' ? 'block' : 'none';
-    });
-
-    document.addEventListener('click', (e) => {
-        if (!phoneContactBtn.contains(e.target) && !phoneMenu.contains(e.target)) {
-            phoneMenu.style.display = 'none';
-        }
-    });
-
-    phoneMenu.querySelectorAll('.contact-menu-item').forEach(item => {
-        item.addEventListener('click', () => { phoneMenu.style.display = 'none'; });
-    });
-}

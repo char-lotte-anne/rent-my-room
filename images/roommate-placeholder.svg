@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Placeholder for roommate photo">
+  <rect width="640" height="440" fill="#f3e3ee"/>
+  <circle cx="320" cy="170" r="72" fill="#c946a0" opacity="0.45"/>
+  <path d="M170 440c0-94 67-160 150-160s150 66 150 160z" fill="#c946a0" opacity="0.45"/>
+</svg>

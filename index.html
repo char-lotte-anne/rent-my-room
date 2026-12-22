@@ -4,29 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rent My Room in Happy Valley | Western Washington University</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div class="site-top">
+    <!-- Portfolio Notice Banner -->
+    <div class="portfolio-banner" role="note">
+        <p><strong>This room has been filled.</strong> I'm keeping this website up for my portfolio only.</p>
+    </div>
     <!-- Header / Navigation -->
     <header class="header">
         <div class="container">
-            <div class="logo">🏠 Happy Valley</div>
+            <div class="logo">Happy Valley</div>
             <nav class="nav">
                 <a href="#about">About</a>
-                <a href="#vibe">The Vibe</a>
+                <a href="#vibe">Roommates</a>
                 <a href="#how-we-live">How We Live</a>
-                <a href="#gallery">Take a Look Around</a>
+                <a href="#gallery">Photos</a>
                 <a href="#apply">Apply</a>
             </nav>
         </div>
     </header>
+    </div>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>Room for Rent<br><span class="highlight">Happy Valley</span></h1>
-            <p class="subtitle">One bedroom in a welcoming 4bed/2bath apartment near WWU<br>Ready for a chill, clean, and communicative living situation? Let's talk.</p>
+            <p class="subtitle">One bedroom in a welcoming 4bed/2bath apartment near WWU<br>We're pretty relaxed, we keep it clean, and we talk to each other.</p>
             
             <!-- Room Selector -->
             <div class="room-selector">
@@ -35,44 +41,40 @@
                     <span class="room-price">$625/mo</span>
                 </button>
                 <button class="room-option" data-room="other">
-                    <span class="room-name">Allie's Room</span>
+                    <span class="room-name">Other Room</span>
                     <span class="room-price">$575/mo</span>
                 </button>
             </div>
-            <p class="room-note"><strong>Pick one room or the other!</strong><br><em>Allie would switch to Charlotte's room if someone takes hers.</em></p>
+            <p class="room-note"><strong>Only one of these rooms is available.</strong><br><em>If you pick the other room, the roommate in it now will move into mine.</em></p>
 
             <div class="hero-cta">
-                <a href="quiz.html" class="btn btn-primary">🎯 Take the Compatibility Quiz!</a>
-                <a href="#vibe" class="btn btn-secondary">Get to Know Us</a>
+                <a href="quiz.html" class="btn btn-primary">Take the quiz</a>
+                <a href="#vibe" class="btn btn-secondary">Meet the roommates</a>
             </div>
         </div>
         <div class="hero-image-placeholder">
             <img id="hero-image" src="images/main-bedroom-view.jpg" alt="Cozy bedroom with natural light" class="hero-image">
             <div class="price-tag" id="price-tag">$625<span>/mo</span></div>
-            <p class="price-details">W/S/G Included<br/>Lease ends July 17</p>
+            <p class="price-details">W/S/G included<br/>Lease ends July 17</p>
         </div>
     </section>
 
     <!-- Quick Facts -->
     <section class="quick-facts">
         <div class="container">
-            <h2>The Essentials</h2>
+            <h2>The Basics</h2>
             <div class="facts-grid">
                 <div class="fact">
-                    <span class="fact-icon">📍</span>
-                    <p><strong>Location:</strong><br>Happy Valley Area<br>5 min walk to WWU<br><br><br>Close to Haggen, grocery, bus</p>
+                    <p><strong>Location:</strong><br>Happy Valley Area<br>5 min walk to WWU<br><br><br>Close to Haggen and the bus</p>
                 </div>
                 <div class="fact">
-                    <span class="fact-icon">💰</span>
-                    <p><strong>$625/month</strong><br>Water, sewer,<br>garbage included<br><br><br>Only pay change of tenancy + application fees</p>
+                    <p><strong>$625/month</strong><br>Water, sewer,<br>garbage included<br><br><br>You only pay the change of tenancy and application fees</p>
                 </div>
                 <div class="fact">
-                    <span class="fact-icon">📅</span>
-                    <p><strong>Lease Takeover:</strong><br>April 1 - July 17, 2026<br><br><strong>THIS IS THE END DATE</strong><br>(Flexible arrival, but lease ends July 17)</p>
+                    <p><strong>Lease takeover:</strong><br>April 1 to July 17, 2026<br><br>Move-in is flexible, but <strong>the lease ends July 17</strong></p>
                 </div>
                 <div class="fact">
-                    <span class="fact-icon">🛏️</span>
-                    <p><strong>Room <br>(FREE Furniture Available)</strong><br>4 bed / 2 bath<br><br><br>Shared living spaces<br>Laundry in building</p>
+                    <p><strong>Room <br>(free furniture available)</strong><br>4 bed / 2 bath<br><br><br>Shared living spaces<br>Laundry in building</p>
                 </div>
             </div>
         </div>
@@ -83,24 +85,20 @@
         <div class="container">
             <div class="about-content">
                 <div class="about-text">
-                    <h2>This Is Home</h2>
-                    <p>Close to campus, close to everything. This is where people actually like living together.</p>
+                    <h2>About the Apartment</h2>
+                    <p>It's close to campus and we like living together.</p>
                     <div class="features">
                         <div class="feature-item">
-                            <span class="check">✓</span>
                             <span>5 min walk to WWU</span>
                         </div>
                         <div class="feature-item">
-                            <span class="check">✓</span>
                             <span>Laundry in building</span>
                         </div>
                         <div class="feature-item">
-                            <span class="check">✓</span>
-                            <span>Near bus stops & Haggen</span>
+                            <span>Near bus stops and Haggen</span>
                         </div>
                         <div class="feature-item">
-                            <span class="check">✓</span>
-                            <span>Chill, clean, communicative vibes</span>
+                            <span>Clean, relaxed roommates</span>
                         </div>
                     </div>
                 </div>
@@ -114,52 +112,51 @@
     <!-- The Vibe Section -->
     <section class="roommates" id="vibe">
         <div class="container">
-            <h2>Meet Charlotte & Your Future Roommates 💕</h2>
-            <p class="section-subtitle">Three people who genuinely love living together</p>
+            <h2>Meet the Roommates</h2>
+            <p class="section-subtitle">Me and the three people you'd be living with</p>
             
             <div class="roommate-intro">
-                <p><strong>Hi! I'm Charlotte.</strong> Graduating from Western & looking for someone awesome. We genuinely like each other (rare!). We thrift, hike, and respect boundaries. You'd be joining something special.</p>
+                <p><strong>Hi, I'm Charlotte.</strong> I'm graduating from Western and looking for someone to take my room. We all like each other, which is rare. We go thrifting and hiking together, and we respect each other's boundaries.</p>
             </div>
 
             <div class="why-moving">
-                <h3>💭 Why I'm Moving</h3>
-                <p>Graduating from WWU. This apartment is amazing. I want someone who'll love it the way I do. Your quiz score matters!</p>
+                <h3>Why I'm Moving</h3>
+                <p>I'm graduating from WWU. I love this apartment and I want to give my room to someone who will love it too. The quiz shows how similar you are to me, so please take it.</p>
             </div>
 
             <div class="roommate-vibe">
-                <h3>🏳️‍🌈 The Household Vibe</h3>
-                <p><strong>Direct communicators + Grace = Peace</strong></p>
-                <p>We talk things through honestly, know mistakes happen, and we're kind about it. That's the culture.</p>
-                <p style="margin-top: 1rem;"><strong>✓ LGBTQ+ friendly & welcoming to everyone</strong><br>✓ Everyone here is fully vaxxed + boosted</p>
+                <h3>What the House Is Like</h3>
+                <p>If something is bothering us, we say so and we're kind about it. Everyone makes mistakes.</p>
+                <p style="margin-top: 1rem;"><strong>We are LGBTQ+ friendly and everyone is welcome.</strong></p>
             </div>
 
             <!-- Meet the Roommates -->
             <div class="roommates-grid">
                 <div class="roommate-card">
-                    <img src="images/mia.jpg" alt="Mia (right in photo)" class="roommate-photo">
-                    <h3>🧚 Mia</h3>
-                    <p><strong>25 • Anthropology Major • Graduating Spring</strong></p>
-                    <p>Introverted homebody who loves to chat. She's obsessed with thrifting, Love Island, and swimming. She's the calm, thoughtful presence in the apartment.</p>
-                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Moving out at end of lease (July 17)</em></p>
-                    <p><a href="https://www.instagram.com/mia.camillle" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 500;">@mia.camillle</a></p>
+                    <img src="images/roommate-placeholder.svg" alt="Placeholder for roommate photo" class="roommate-photo">
+                    <h3>Roommate 1</h3>
+                    <p><strong>Age • Major • School</strong></p>
+                    <p>This info has been removed for privacy.</p>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Lease plans go here</em></p>
+                    <p style="color: var(--primary); font-weight: 500;">@instagram</p>
                 </div>
 
                 <div class="roommate-card">
-                    <img src="images/allie.jpg" alt="Allie" class="roommate-photo">
-                    <h3>💅 Allie</h3>
-                    <p><strong>20 • Biology & Anthropology • WWU</strong></p>
-                    <p>All about self-care, quality time with friends, and dancing. She brings energy and fun to the house while keeping things real and supportive. Kelly's sibling!</p>
-                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Likely staying next year</em></p>
-                    <p><a href="https://www.instagram.com/allieebelle" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 500;">@allieebelle</a></p>
+                    <img src="images/roommate-placeholder.svg" alt="Placeholder for roommate photo" class="roommate-photo">
+                    <h3>Roommate 2</h3>
+                    <p><strong>Age • Major • School</strong></p>
+                    <p>This info has been removed for privacy.</p>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Lease plans go here</em></p>
+                    <p style="color: var(--primary); font-weight: 500;">@instagram</p>
                 </div>
 
                 <div class="roommate-card">
-                    <img src="images/real-kelly.jpg" alt="Kelly" class="roommate-photo">
-                    <h3>🎨 Kelly</h3>
-                    <p><strong>19 • Business Major • WWU</strong></p>
-                    <p>Creative soul who loves drawing, video games, and music. Kelly tends to be a room-person, working on creative projects. Quiet, independent presence in the apartment. Allie's sibling!</p>
-                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Likely staying next year</em></p>
-                    <p><a href="https://www.instagram.com/oystermushroomi" target="_blank" style="color: var(--primary); text-decoration: none; font-weight: 500;">@oystermushroomi</a></p>
+                    <img src="images/roommate-placeholder.svg" alt="Placeholder for roommate photo" class="roommate-photo">
+                    <h3>Roommate 3</h3>
+                    <p><strong>Age • Major • School</strong></p>
+                    <p>This info has been removed for privacy.</p>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px;"><em>Lease plans go here</em></p>
+                    <p style="color: var(--primary); font-weight: 500;">@instagram</p>
                 </div>
             </div>
         </div>
@@ -168,28 +165,28 @@
     <!-- How We Live Section -->
     <section class="how-we-live" id="how-we-live">
         <div class="container">
-            <h2>How We Actually Live Here</h2>
-            <p class="section-subtitle">Here's what day-to-day looks like with us</p>
+            <h2>How We Live</h2>
+            <p class="section-subtitle">What to expect day to day</p>
 
             <div class="living-details">
                 <div class="detail-card">
-                    <h3>😴 Sleep & Schedules</h3>
-                    <p>Sleep 10pm-1am, wake 9-11am. Reasonable schedules. Everyone's flexible.</p>
+                    <h3>Sleep</h3>
+                    <p>We usually go to sleep between 10pm and 1am and wake up between 9 and 11am. Everyone is flexible.</p>
                 </div>
 
                 <div class="detail-card">
-                    <h3>👥 Social Life & Guests</h3>
-                    <p>Few people over a month. Love hanging in common spaces but respect quiet time. <strong>No parties.</strong></p>
+                    <h3>Guests</h3>
+                    <p>We have a few people over a month. We like hanging out in the common spaces, but we respect quiet time. <strong>No parties.</strong></p>
                 </div>
 
                 <div class="detail-card">
-                    <h3>🍽️ Dishes & Kitchen</h3>
-                    <p>Dishes done daily in the dishwasher. Keeps the kitchen feeling fresh and inviting for everyone.</p>
+                    <h3>Dishes</h3>
+                    <p>We run the dishwasher every day so the kitchen stays clean.</p>
                 </div>
 
                 <div class="detail-card">
-                    <h3>🧹 The Chore Rotation</h3>
-                    <p>Each of us does one chore per week, cycling through the month:</p>
+                    <h3>Chores</h3>
+                    <p>We each do one chore a week and rotate through the month:</p>
                     <div class="chore-chart">
                         <div class="chore-item">
                             <span class="chore-week">Week 1</span>
@@ -197,7 +194,7 @@
                         </div>
                         <div class="chore-item">
                             <span class="chore-week">Week 2</span>
-                            <span class="chore-task">Vacuum & dust</span>
+                            <span class="chore-task">Vacuum and dust</span>
                         </div>
                         <div class="chore-item">
                             <span class="chore-week">Week 3</span>
@@ -205,56 +202,55 @@
                         </div>
                         <div class="chore-item">
                             <span class="chore-week">Week 4</span>
-                            <span class="chore-task">Load/unload dishwasher</span>
+                            <span class="chore-task">Load and unload the dishwasher</span>
                         </div>
                     </div>
-                    <p style="margin-top: 1rem;">Fair, clear, no surprises.</p>
                 </div>
 
                 <div class="detail-card">
-                    <h3>✨ Cleaning Standards</h3>
-                    <p>Clean but not obsessive. Personal space = your mess. Common areas = shared care.</p>
+                    <h3>Cleaning</h3>
+                    <p>We're clean but not obsessive about it. Your room can be as messy as you want. We all take care of the common areas.</p>
                 </div>
 
                 <div class="detail-card">
-                    <h3>💬 When There's Conflict</h3>
-                    <p>Direct conversation + grace. We talk about it honestly, know mistakes happen, and prioritize compromise.</p>
+                    <h3>Conflict</h3>
+                    <p>We talk about it directly and try to find a compromise.</p>
                 </div>
             </div>
 
             <div class="furniture-section">
-                <h3>What's Here & What We'd Add</h3>
+                <h3>Shared Furniture</h3>
                 <div class="furniture-grid">
                     <div class="furniture-item">
                         <p class="furniture-label">We have:</p>
                         <ul>
-                            <li>✓ Couch</li>
-                            <li>✓ Dining table & chairs (can be swapped)</li>
-                            <li>✓ Coffee table</li>
-                            <li>✓ Rug</li>
-                            <li>✓ TV & TV stand</li>
+                            <li>Couch</li>
+                            <li>Dining table and chairs (can be swapped)</li>
+                            <li>Coffee table</li>
+                            <li>Rug</li>
+                            <li>TV and TV stand</li>
                         </ul>
                     </div>
                     <div class="furniture-item">
-                        <p class="furniture-label">We'd love:</p>
+                        <p class="furniture-label">We still need:</p>
                         <ul>
-                            <li>→ Coat rack</li>
-                            <li>→ Shoe rack</li>
-                            <li>→ Your ideas!</li>
+                            <li>Coat rack</li>
+                            <li>Shoe rack</li>
+                            <li>Anything else you want to bring</li>
                         </ul>
                     </div>
                 </div>
             </div>
 
             <div class="furniture-section">
-                <h3>Charlotte's Room Furniture (Optional, FREE!)</h3>
-                <p>You can take any/all of Charlotte's furniture. Mix & match—make it yours!</p>
+                <h3>Free Furniture in My Room</h3>
+                <p>You can keep any or all of my furniture for free. You don't have to take any of it.</p>
                 <div class="bedroom-furniture-list">
                     <ul>
-                        <li>🛏️ Bed, mattress, sheets</li>
-                        <li>🗄️ Dresser, storage bins</li>
-                        <li>📚 Bookshelf, desk & chair</li>
-                        <li>🎨 Decor (posters, art, lights)</li>
+                        <li>Bed, mattress, sheets</li>
+                        <li>Dresser, storage bins</li>
+                        <li>Bookshelf, desk, chair</li>
+                        <li>Decor (posters, art, lights)</li>
                     </ul>
                 </div>
             </div>
@@ -264,7 +260,7 @@
     <!-- Image Gallery Section -->
     <section class="gallery-section" id="gallery">
         <div class="container">
-            <h2>Take a Look Around 📸</h2>
+            <h2>Photos</h2>
             <div class="gallery-grid" id="galleryGrid">
                 <img src="images/main-bedroom-view.jpg" alt="Main bedroom view" class="gallery-image">
                 <img src="images/alt-bedroom-view.jpg" alt="Alternate bedroom view" class="gallery-image">
@@ -291,8 +287,8 @@
         <div class="lightbox-container">
             <img id="lightbox-image" src="" alt="Gallery image" class="lightbox-img">
             <div class="lightbox-controls">
-                <button id="zoom-in" class="zoom-btn">🔍+</button>
-                <button id="zoom-out" class="zoom-btn">🔍−</button>
+                <button id="zoom-in" class="zoom-btn" aria-label="Zoom in">+</button>
+                <button id="zoom-out" class="zoom-btn" aria-label="Zoom out">-</button>
                 <span id="zoom-level">100%</span>
             </div>
         </div>
@@ -304,82 +300,79 @@
     <!-- What We're Looking For -->
     <section class="looking-for">
         <div class="container">
-            <h2>The Perfect Fit For Us</h2>
-            <p class="section-subtitle">You don't have to be perfect. But these qualities matter:</p>
+            <h2>What We're Looking For</h2>
+            <p class="section-subtitle">You don't have to be perfect, but these things matter to us</p>
             
             <div class="requirements">
                 <div class="req-item">
-                    <h4>✓ Respectful & Kind</h4>
-                    <p>Genuinely. We can tell. This matters more than you think.</p>
+                    <h4>Respectful and kind</h4>
+                    <p>This one matters the most.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✓ Direct Communicator</h4>
-                    <p>Tell us what's up. Let's figure it out together. No ghosting, no silent treatment.</p>
+                    <h4>Direct</h4>
+                    <p>If something is wrong, tell us and we'll figure it out. Please don't give us the silent treatment.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✓ Loves Clean Common Spaces</h4>
-                    <p>We're not looking for spotless. We're looking for <em>cared for.</em> End of day? Tidy living room + kitchen.</p>
+                    <h4>Keeps common spaces clean</h4>
+                    <p>It doesn't have to be spotless. We just want the living room and kitchen tidy at the end of the day.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✓ Reliable With Rent</h4>
-                    <p>On time, every time. We're all counting on each other.</p>
+                    <h4>Pays rent on time</h4>
+                    <p>Every month. We're all counting on each other.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✗ No Smoking or Vaping</h4>
-                    <p>Hard pass. Our space is smoke-free.</p>
+                    <h4>No smoking or vaping</h4>
+                    <p>The apartment is smoke-free.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✗ No House Parties</h4>
-                    <p>We want a chill space to come home to, not a turn-up zone.</p>
+                    <h4>No house parties</h4>
+                    <p>We want to come home to a quiet apartment.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✗ No Pets</h4>
-                    <p>Even ESAs will not work here, we have allergies in the house!</p>
+                    <h4>No pets</h4>
+                    <p>Sorry, ESAs won't work here either.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✗ No Couples</h4>
-                    <p>Only one person will move in—we need individual tenants.</p>
+                    <h4>No couples</h4>
+                    <p>Only one person can move in.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✓ Under 26</h4>
-                    <p>Similar life stage = easier compatibility.</p>
+                    <h4>Under 26</h4>
+                    <p>It's easier to live with people at a similar stage of life.</p>
                 </div>
                 <div class="req-item">
-                    <h4>✓ NOT a Cisgendered Man</h4>
-                    <p>This is our household dynamic. We're looking for women, non-binary, or trans folks.</p>
+                    <h4>Not a cisgender man</h4>
+                    <p>We're looking for women, non-binary, or trans people.</p>
                 </div>
             </div>
 
-            <div class="diversity-note">
-                <p><strong>We want:</strong> Direct communication, clean common spaces, reliable & respectful. You don't need to be perfect—just care.</p>
-            </div>
         </div>
     </section>
 
     <!-- Interview Section -->
     <section class="interview">
         <div class="container">
-            <h2>Let's Get to Know Each Other</h2>
-            <p class="section-subtitle">When we chat, we'll talk about:</p>
+            <h2>What We'll Ask You</h2>
+            <p class="section-subtitle">When we talk, we'll go over</p>
             
             <div class="interview-content">
                 <div class="interview-text">
                     <ul class="interview-questions">
                         <li>Sleep schedule</li>
-                        <li>Partner/significant other situation</li>
+                        <li>If you have a partner</li>
                         <li>How often you have people over</li>
-                        <li>Dishes & cleaning approach</li>
+                        <li>Dishes</li>
                         <li>Cooking habits</li>
-                        <li>How you handle chores</li>
-                        <li>Conflict resolution style</li>
-                        <li>Cleaning frequency</li>
-                        <li>Rent payment reliability</li>
-                        <li>Furniture/belongings you have</li>
+                        <li>Chores</li>
+                        <li>How you handle conflict</li>
+                        <li>How often you clean</li>
+                        <li>Paying rent on time</li>
+                        <li>What furniture you have</li>
                     </ul>
                 </div>
                 <div class="interview-why">
                     <h3>Why?</h3>
-                    <p>We're not judging. We just want to make sure we're a good fit and you'll be happy here.</p>
+                    <p>We're not judging you. We want to make sure we get along and that you'll be happy here.</p>
                 </div>
             </div>
         </div>
@@ -388,49 +381,39 @@
     <!-- Apply Section -->
     <section class="apply-section" id="apply">
         <div class="container">
-            <h2>Ready? Let's Do This! ✨</h2>
-            <p class="section-subtitle">Here's how it works:</p>
+            <h2>How to Apply</h2>
+            <p class="section-subtitle">There are four steps</p>
             
             <div class="apply-process">
                 <div class="process-step">
                     <div class="step-number">1</div>
-                    <h3>Take the Quiz</h3>
-                    <p>Quick vibe check.</p>
+                    <h3>Take the quiz</h3>
+                    <p>It's 8 questions.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">2</div>
-                    <h3>Reach Out</h3>
-                    <p>Text or DM us.</p>
+                    <h3>Reach out</h3>
+                    <p>DM me on Instagram.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">3</div>
                     <h3>Chat</h3>
-                    <p>Call or video to vibe.</p>
+                    <p>We'll set up a time to talk.</p>
                 </div>
                 <div class="process-step">
                     <div class="step-number">4</div>
                     <h3>Apply</h3>
-                    <p><a href = "https://www.visitlandmark.com/application-process" target="_blank"> Landmark Real Estate.</a></p>
+                    <p><a href = "https://www.visitlandmark.com/application-process" target="_blank">Apply through Landmark Real Estate.</a></p>
                 </div>
             </div>
 
             <div class="apply-cta">
-                <h3>Let's Connect! 💬</h3>
+                <h3>Contact Me</h3>
                 <div class="contact-method">
-                    <p><strong>📱 Text or Call:</strong></p>
-                    <div class="contact-options">
-                        <button id="phone-contact-btn" class="contact-info contact-button">206-981-8327</button>
-                        <div id="phone-menu" class="contact-menu" style="display: none;">
-                            <a href="tel:206-981-8327" class="contact-menu-item">📞 Call</a>
-                            <a href="sms:206-981-8327" class="contact-menu-item">💬 Text</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-method">
-                    <p><strong>📸 Instagram:</strong></p>
+                    <p><strong>Instagram:</strong></p>
                     <a href="https://www.instagram.com/char.lotte.anne/" target="_blank" class="contact-info">@char.lotte.anne</a>
                 </div>
-                <p class="contact-note">Texting is fastest! Just introduce yourself and we'll take it from there. 💕</p>
+                <p class="contact-note">Send me a DM and tell me a little about yourself.</p>
             </div>
         </div>
     </section>
@@ -439,10 +422,10 @@
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Happy Valley | Bellingham, WA</p>
-            <p>Questions about the lease process? Learn more at <a href="https://www.visitlandmark.com" target="_blank">Landmark Real Estate</a></p>
+            <p>For questions about the lease process, go to <a href="https://www.visitlandmark.com" target="_blank">Landmark Real Estate</a></p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>

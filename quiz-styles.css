@@ -22,6 +22,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 60px;
 }
 
 body {
@@ -40,6 +41,28 @@ h1, h2, h3 {
     max-width: 800px;
     margin: 0 auto;
     padding: 0 20px;
+}
+
+/* ============ PORTFOLIO BANNER ============ */
+.portfolio-banner {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(120deg, var(--primary-dark) 0%, var(--secondary) 100%);
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.portfolio-banner p {
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.portfolio-banner strong {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
 }
 
 /* ============ HEADER ============ */
@@ -412,14 +435,14 @@ h1, h2, h3 {
 }
 
 .result-details li::before {
-    content: '✓ ';
+    content: '• ';
     color: var(--success);
     font-weight: 800;
     margin-right: 10px;
 }
 
 .result-details li.concern::before {
-    content: '⚠ ';
+    content: '• ';
     color: var(--warning);
 }
 
